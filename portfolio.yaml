@@ -1,1 +1,20 @@
 
+about:
+  name: "Пачан"
+  bio: |
+    Привет! Я Python-разработчик.
+    Пишу Telegram-ботов, backend на FastAPI.
+    Стек: Python, PostgreSQL, Docker, Redis, asyncio.
+  contacts:
+    telegram: "pachan"
+    email: "pachan@example.com"
+    github: "pachan"
+projects:
+  - name: "Freelance Portfolio Bot"
+    description: "Telegram бот для портфолио с интеграцией GitHub"
+    url: "https://github.com/pachan/portfolio-bot"
+    tags: ["python", "aiogram"]
+reviews:
+  - author: "Клиент"
+    text: "Отличная работа, сделано быстро и качественно!"
+    url: "https://..."
